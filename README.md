@@ -78,19 +78,19 @@ Designed around an **append-only stock movement ledger**, **SQL Server transacti
 
 | Login Screen | Dashboard & Command Center |
 |---|---|
-| ![Login Screen]("C:\Users\amjad\OneDrive\Desktop\Stockly\LogIn.png") | ![Dashboard]("C:\Users\amjad\OneDrive\Desktop\Stockly\Dashboard.png") |
+| ![Login Screen](Screenshots/LogIn.png) | ![Dashboard](Screenshots/Dashboard.png) |
 
 | Warehouses & Facilities | Stock Movements & Transfers |
 |---|---|
-| ![Warehouses]("C:\Users\amjad\OneDrive\Desktop\Stockly\Warehouse.png") | ![Stock Movements]("C:\Users\amjad\OneDrive\Desktop\Stockly\StockMovement.png") |
+| ![Warehouses](Screenshots/Warehouse.png) | ![Stock Movements](Screenshots/StockMovement.png) |
 
 | Demand Forecasting | AI Inventory Assistant |
 |---|---|
-| ![Demand Forecasting]("C:\Users\amjad\OneDrive\Desktop\Stockly\Demand.png") | ![AI Assistant]("C:\Users\amjad\OneDrive\Desktop\Stockly\AiAssistant.png") |
+| ![Demand Forecasting](Screenshots/Demand.png) | ![AI Assistant](Screenshots/AiAssistant.png) |
 
 | Audit Trail & Compliance |
 |---|
-| ![Audit Trail]("C:\Users\amjad\OneDrive\Desktop\Stockly\Audit.png") |
+| ![Audit Trail](Screenshots/Audit.png) |
 
 ---
 
